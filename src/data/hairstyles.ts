@@ -18,19 +18,28 @@ export interface Hairstyle {
   price: number
 }
 
+export const categoryLabels: Record<HairstyleCategory, string> = {
+  all: 'Все',
+  fade: 'Фейд',
+  classic: 'Классика',
+  textured: 'Текстура',
+  long: 'Длинные',
+  beard: 'Борода',
+}
+
 export const galleryCategories: { id: HairstyleCategory; label: string }[] = [
-  { id: 'all', label: 'ALL' },
-  { id: 'fade', label: 'FADE' },
-  { id: 'classic', label: 'CLASSIC' },
-  { id: 'textured', label: 'TEXTURED' },
-  { id: 'long', label: 'LONG' },
-  { id: 'beard', label: 'BEARD' },
+  { id: 'all', label: 'ВСЕ' },
+  { id: 'fade', label: 'ФЕЙД' },
+  { id: 'classic', label: 'КЛАССИКА' },
+  { id: 'textured', label: 'ТЕКСТУРА' },
+  { id: 'long', label: 'ДЛИННЫЕ' },
+  { id: 'beard', label: 'БОРОДА' },
 ]
 
 export const hairstyles: Hairstyle[] = [
   {
     id: 1,
-    name: 'Low Fade',
+    name: 'Низкий фейд',
     category: 'fade',
     image:
       'https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=800&q=80',
@@ -43,7 +52,7 @@ export const hairstyles: Hairstyle[] = [
   },
   {
     id: 2,
-    name: 'Mid Fade',
+    name: 'Средний фейд',
     category: 'fade',
     image:
       'https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80',
@@ -56,12 +65,12 @@ export const hairstyles: Hairstyle[] = [
   },
   {
     id: 3,
-    name: 'High Fade',
+    name: 'Высокий фейд',
     category: 'fade',
     image:
       'https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=800&q=80',
     description:
-      'Высокий фейд с чётким силуэтом. Максимально чистый и дерзкий look.',
+      'Высокий фейд с чётким силуэтом. Максимально чистый и дерзкий образ.',
     suitableFor: 'Тем, кто любит контраст и чёткие линии',
     hairLength: 'Короткие',
     duration: '~45 минут',
@@ -69,7 +78,7 @@ export const hairstyles: Hairstyle[] = [
   },
   {
     id: 4,
-    name: 'Textured Crop',
+    name: 'Текстурный кроп',
     category: 'textured',
     image:
       'https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=80',
@@ -82,7 +91,7 @@ export const hairstyles: Hairstyle[] = [
   },
   {
     id: 5,
-    name: 'French Crop',
+    name: 'Французский кроп',
     category: 'textured',
     image:
       'https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?auto=format&fit=crop&w=800&q=80',
@@ -95,12 +104,12 @@ export const hairstyles: Hairstyle[] = [
   },
   {
     id: 6,
-    name: 'Slick Back',
+    name: 'Слик бэк',
     category: 'classic',
     image:
       'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=80',
     description:
-      'Классическая укладка назад с блеском и строгой формой. Premium classic.',
+      'Классическая укладка назад с блеском и строгой формой.',
     suitableFor: 'Средней и длинной длине волос',
     hairLength: 'Средние',
     duration: '~50 минут',
@@ -108,7 +117,7 @@ export const hairstyles: Hairstyle[] = [
   },
   {
     id: 7,
-    name: 'Pompadour',
+    name: 'Помпадур',
     category: 'classic',
     image:
       'https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?auto=format&fit=crop&w=800&q=80',
@@ -121,7 +130,7 @@ export const hairstyles: Hairstyle[] = [
   },
   {
     id: 8,
-    name: 'Buzz Cut',
+    name: 'Базз кат',
     category: 'classic',
     image:
       'https://images.unsplash.com/photo-1531384441138-2736e62e0919?auto=format&fit=crop&w=800&q=80',
@@ -134,7 +143,7 @@ export const hairstyles: Hairstyle[] = [
   },
   {
     id: 9,
-    name: 'Crew Cut',
+    name: 'Крю кат',
     category: 'classic',
     image:
       'https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=800&q=80',
@@ -147,7 +156,7 @@ export const hairstyles: Hairstyle[] = [
   },
   {
     id: 10,
-    name: 'Beard Fade',
+    name: 'Фейд бороды',
     category: 'beard',
     image:
       'https://images.unsplash.com/photo-1516251193007-45ef944ab0c6?auto=format&fit=crop&w=800&q=80',
@@ -160,7 +169,7 @@ export const hairstyles: Hairstyle[] = [
   },
   {
     id: 11,
-    name: 'Long Textured',
+    name: 'Длинные текстурные',
     category: 'long',
     image:
       'https://images.unsplash.com/photo-1463453091185-61582044d556?auto=format&fit=crop&w=800&q=80',
@@ -173,7 +182,7 @@ export const hairstyles: Hairstyle[] = [
   },
   {
     id: 12,
-    name: 'Full Beard Shape',
+    name: 'Форма бороды',
     category: 'beard',
     image:
       'https://images.unsplash.com/photo-1570158268183-d296b2892211?auto=format&fit=crop&w=800&q=80',

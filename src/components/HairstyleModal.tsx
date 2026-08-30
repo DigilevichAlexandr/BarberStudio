@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { X } from 'lucide-react'
-import type { Hairstyle } from '../data/hairstyles'
+import { categoryLabels, type Hairstyle } from '../data/hairstyles'
 
 interface HairstyleModalProps {
   style: Hairstyle
@@ -48,7 +48,7 @@ export default function HairstyleModal({
             type="button"
             onClick={onClose}
             className="absolute right-4 top-4 rounded-full bg-black/60 p-2 text-white backdrop-blur"
-            aria-label="Close"
+            aria-label="Закрыть"
           >
             <X className="h-5 w-5" />
           </button>
@@ -56,7 +56,7 @@ export default function HairstyleModal({
 
         <div className="p-6 sm:p-8">
           <p className="text-xs uppercase tracking-[0.25em] text-accent">
-            {style.category}
+            {categoryLabels[style.category]}
           </p>
           <h3 className="heading-display mt-2 text-3xl sm:text-4xl">
             {style.name.toUpperCase()}

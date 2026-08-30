@@ -64,10 +64,10 @@ export default function Booking({ defaults }: BookingProps) {
           <div className="grid lg:grid-cols-2">
             <div className="border-b border-border p-8 sm:p-10 lg:border-b-0 lg:border-r">
               <p className="mb-3 text-xs font-semibold tracking-[0.28em] text-accent">
-                BOOKING
+                ЗАПИСЬ
               </p>
               <h2 className="heading-display text-4xl sm:text-5xl">
-                READY FOR A NEW LOOK?
+                ГОТОВ К НОВОМУ ОБРАЗУ?
               </h2>
               <p className="mt-4 text-muted sm:text-lg">
                 Выбери удобное время и запишись на стрижку.
@@ -198,7 +198,7 @@ export default function Booking({ defaults }: BookingProps) {
                     </p>
                   ) : null}
                   <button type="submit" className="btn-primary mt-2 w-full">
-                    BOOK NOW
+                    ЗАПИСАТЬСЯ
                   </button>
                 </form>
               )}

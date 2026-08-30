@@ -11,10 +11,10 @@ export default function Contact() {
       <div ref={ref} className="container-x reveal">
         <div className="mb-12 max-w-2xl">
           <p className="mb-3 text-xs font-semibold tracking-[0.28em] text-accent">
-            LOCATION
+            ЛОКАЦИЯ
           </p>
           <h2 className="heading-display text-4xl sm:text-5xl lg:text-6xl">
-            FIND US
+            КАК НАС НАЙТИ
           </h2>
         </div>
 
@@ -22,7 +22,7 @@ export default function Contact() {
           <div className="space-y-4 rounded-3xl border border-border bg-surface-2 p-6 sm:p-8">
             <p className="flex items-start gap-3 text-white/80">
               <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-accent" />
-              Minsk, Belarus
+              Минск, Беларусь
             </p>
             <a
               href="tel:+375291234567"
@@ -51,14 +51,14 @@ export default function Contact() {
             </a>
             <p className="flex items-center gap-3 text-white/80">
               <Clock className="h-5 w-5 shrink-0 text-accent" />
-              Mon–Sun 10:00–22:00
+              Пн–Вс 10:00–22:00
             </p>
           </div>
 
           <div className="relative overflow-hidden rounded-3xl border border-border">
             <img
               src={images.map}
-              alt="Карта района Minsk"
+              alt="Карта района Минска"
               className="h-72 w-full object-cover sm:h-full min-h-72"
             />
             <div className="absolute inset-0 bg-black/35" />
@@ -67,7 +67,7 @@ export default function Contact() {
                 <p className="heading-display text-xl tracking-wider">
                   BARBER STUDIO
                 </p>
-                <p className="mt-1 text-sm text-white/70">Minsk, Belarus</p>
+                <p className="mt-1 text-sm text-white/70">Минск, Беларусь</p>
               </div>
             </div>
           </div>

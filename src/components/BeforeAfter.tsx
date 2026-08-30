@@ -37,10 +37,10 @@ export default function BeforeAfter() {
       <div ref={ref} className="container-x reveal">
         <div className="mb-10 max-w-2xl">
           <p className="mb-3 text-xs font-semibold tracking-[0.28em] text-accent">
-            RESULTS
+            РЕЗУЛЬТАТ
           </p>
           <h2 className="heading-display text-4xl sm:text-5xl lg:text-6xl">
-            THE DIFFERENCE
+            ДО И ПОСЛЕ
           </h2>
           <p className="mt-4 text-muted">
             Потяни слайдер — увидишь разницу до и после.
@@ -58,7 +58,7 @@ export default function BeforeAfter() {
         >
           <img
             src={images.after}
-            alt="After haircut"
+            alt="После стрижки"
             className="absolute inset-0 h-full w-full object-cover"
             draggable={false}
           />
@@ -68,7 +68,7 @@ export default function BeforeAfter() {
           >
             <img
               src={images.before}
-              alt="Before haircut"
+              alt="До стрижки"
               className="h-full w-full object-cover"
               draggable={false}
             />
@@ -84,10 +84,10 @@ export default function BeforeAfter() {
           </div>
 
           <span className="absolute left-4 top-4 rounded-full bg-black/60 px-3 py-1 text-xs font-semibold tracking-wider backdrop-blur">
-            BEFORE
+            ДО
           </span>
           <span className="absolute right-4 top-4 rounded-full bg-accent px-3 py-1 text-xs font-semibold tracking-wider text-black">
-            AFTER
+            ПОСЛЕ
           </span>
         </div>
       </div>

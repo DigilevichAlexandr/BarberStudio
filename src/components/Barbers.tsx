@@ -13,10 +13,10 @@ export default function Barbers({ onChooseBarber }: BarbersProps) {
       <div ref={ref} className="container-x reveal">
         <div className="mb-12 max-w-2xl">
           <p className="mb-3 text-xs font-semibold tracking-[0.28em] text-accent">
-            TEAM
+            КОМАНДА
           </p>
           <h2 className="heading-display text-4xl sm:text-5xl lg:text-6xl">
-            MEET OUR BARBERS
+            НАШИ БАРБЕРЫ
           </h2>
         </div>
 
@@ -47,7 +47,7 @@ export default function Barbers({ onChooseBarber }: BarbersProps) {
                   }}
                   className="btn-outline mt-5 w-full border-white/15"
                 >
-                  CHOOSE BARBER
+                  ВЫБРАТЬ БАРБЕРА
                 </button>
               </div>
             </article>

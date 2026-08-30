@@ -15,12 +15,12 @@ export default function Hero() {
 
       <div className="relative container-x flex min-h-[100svh] flex-col justify-end pb-28 pt-28 sm:justify-center sm:pb-20">
         <p className="animate-fade-up mb-4 text-xs font-semibold tracking-[0.28em] text-accent sm:text-sm">
-          PREMIUM BARBERSHOP · MINSK
+          ПРЕМИУМ БАРБЕРШОП · МИНСК
         </p>
         <h1 className="heading-display animate-fade-up delay-100 max-w-4xl text-5xl leading-[0.95] sm:text-6xl md:text-7xl lg:text-8xl">
-          YOUR STYLE.
+          ТВОЙ СТИЛЬ.
           <br />
-          YOUR BARBER.
+          ТВОЙ БАРБЕР.
         </h1>
         <p className="animate-fade-up delay-200 mt-5 max-w-xl text-base text-white/75 sm:text-lg">
           Мужские стрижки, борода и стиль в одном месте.
@@ -38,11 +38,11 @@ export default function Hero() {
         <div className="animate-fade-up delay-400 mt-10 flex flex-wrap gap-5 text-sm text-white/70">
           <span className="inline-flex items-center gap-2">
             <MapPin className="h-4 w-4 text-accent" />
-            Minsk
+            Минск
           </span>
           <span className="inline-flex items-center gap-2">
             <Clock className="h-4 w-4 text-accent" />
-            Mon–Sun 10:00–22:00
+            Пн–Вс 10:00–22:00
           </span>
         </div>
       </div>

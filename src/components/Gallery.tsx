@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import {
+  categoryLabels,
   galleryCategories,
   hairstyles,
   type Hairstyle,
@@ -27,10 +28,10 @@ export default function Gallery({ onBookStyle }: GalleryProps) {
       <div ref={ref} className="container-x reveal">
         <div className="mb-10 max-w-2xl">
           <p className="mb-3 text-xs font-semibold tracking-[0.28em] text-accent">
-            GALLERY
+            ГАЛЕРЕЯ
           </p>
           <h2 className="heading-display text-4xl sm:text-5xl lg:text-6xl">
-            FIND YOUR STYLE
+            НАЙДИ СВОЙ СТИЛЬ
           </h2>
           <p className="mt-4 text-muted sm:text-lg">
             Выбери стиль. Покажи фото барберу. Мы сделаем остальное.
@@ -77,7 +78,7 @@ export default function Gallery({ onBookStyle }: GalleryProps) {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-4 text-left">
                   <p className="text-xs uppercase tracking-[0.2em] text-accent">
-                    {style.category}
+                    {categoryLabels[style.category]}
                   </p>
                   <h3 className="heading-display mt-1 text-2xl">{style.name}</h3>
                 </div>

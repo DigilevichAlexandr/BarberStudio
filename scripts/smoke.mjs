@@ -13,45 +13,39 @@ async function run() {
   })
 
   await page.goto(BASE, { waitUntil: 'networkidle' })
-  await page.waitForSelector('text=YOUR STYLE')
+  await page.waitForSelector('text=ТВОЙ СТИЛЬ')
 
-  // Gallery filter
-  await page.getByRole('button', { name: 'FADE', exact: true }).click()
+  await page.getByRole('button', { name: 'ФЕЙД', exact: true }).click()
   await page.waitForTimeout(300)
   const fadeCards = await page.locator('#gallery article').count()
   if (fadeCards < 1) errors.push('FADE filter returned no cards')
 
-  await page.getByRole('button', { name: 'ALL', exact: true }).click()
+  await page.getByRole('button', { name: 'ВСЕ', exact: true }).click()
 
-  // Modal
   await page.locator('#gallery article').first().locator('button').first().click()
   await page.waitForSelector('[role="dialog"]')
   await page.locator('[role="dialog"]').getByRole('button', { name: 'ЗАПИСАТЬСЯ' }).click()
   await page.waitForSelector('#booking')
 
-  // Booking form
   await page.fill('input[placeholder="Александр"]', 'Test User')
   await page.fill('input[placeholder="+375 XX XXX XX XX"]', '+375291112233')
   await page.locator('#booking input[type="date"]').fill('2026-09-15')
-  await page.locator('#booking').getByRole('button', { name: 'BOOK NOW' }).click()
+  await page.locator('#booking').getByRole('button', { name: 'ЗАПИСАТЬСЯ' }).click()
   await page.waitForSelector('text=Заявка отправлена!')
 
-  // Services CTA
   await page.getByRole('button', { name: 'НАШИ РАБОТЫ' }).click()
   await page.waitForTimeout(400)
 
-  // Mobile
   const mobile = await browser.newPage({ ...devices['iPhone 13'] })
   const mobileErrors = []
   mobile.on('pageerror', (err) => mobileErrors.push(err.message))
   await mobile.goto(BASE, { waitUntil: 'networkidle' })
-  await mobile.getByLabel('Open menu').click()
-  await mobile.getByRole('banner').getByRole('button', { name: 'Gallery' }).click()
+  await mobile.getByLabel('Открыть меню').click()
+  await mobile.getByRole('banner').getByRole('button', { name: 'Галерея' }).click()
   await mobile.waitForTimeout(400)
-  await mobile.locator('.fixed.inset-x-0.bottom-0').getByRole('button', { name: 'BOOK NOW' }).click()
+  await mobile.locator('.fixed.inset-x-0.bottom-0').getByRole('button', { name: 'ЗАПИСАТЬСЯ' }).click()
   await mobile.waitForSelector('#booking')
 
-  // Before/After drag — reopen desktop page interactions
   await page.goto(BASE, { waitUntil: 'networkidle' })
   await page.locator('#gallery').scrollIntoViewIfNeeded()
   const slider = page.locator('.touch-none').first()

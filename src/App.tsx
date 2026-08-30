@@ -18,7 +18,7 @@ export default function App() {
 
   const bookStyle = (styleName: string) => {
     setBookingDefaults({
-      service: 'Haircut',
+      service: 'Мужская стрижка',
       note: styleName,
     })
     scrollToId('booking')

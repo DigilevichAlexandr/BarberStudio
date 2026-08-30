@@ -10,10 +10,10 @@ export default function Services() {
       <div ref={ref} className="container-x reveal">
         <div className="mb-12 max-w-2xl">
           <p className="mb-3 text-xs font-semibold tracking-[0.28em] text-accent">
-            WHAT WE DO
+            ЧТО МЫ ДЕЛАЕМ
           </p>
           <h2 className="heading-display text-4xl sm:text-5xl lg:text-6xl">
-            SERVICES
+            УСЛУГИ
           </h2>
         </div>
 

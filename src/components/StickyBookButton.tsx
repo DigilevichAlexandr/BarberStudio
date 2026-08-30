@@ -8,7 +8,7 @@ export default function StickyBookButton() {
         onClick={() => scrollToId('booking')}
         className="btn-primary w-full shadow-[0_10px_40px_rgba(201,162,39,0.35)]"
       >
-        BOOK NOW
+        ЗАПИСАТЬСЯ
       </button>
     </div>
   )

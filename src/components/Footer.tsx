@@ -3,12 +3,12 @@ import { scrollToId } from '../hooks/useReveal'
 import { InstagramIcon, TikTokIcon } from './icons'
 
 const links = [
-  { id: 'home', label: 'Home' },
-  { id: 'services', label: 'Services' },
-  { id: 'gallery', label: 'Gallery' },
-  { id: 'barbers', label: 'Barbers' },
-  { id: 'reviews', label: 'Reviews' },
-  { id: 'contact', label: 'Contacts' },
+  { id: 'home', label: 'Главная' },
+  { id: 'services', label: 'Услуги' },
+  { id: 'gallery', label: 'Галерея' },
+  { id: 'barbers', label: 'Барберы' },
+  { id: 'reviews', label: 'Отзывы' },
+  { id: 'contact', label: 'Контакты' },
 ]
 
 export default function Footer() {
@@ -28,7 +28,7 @@ export default function Footer() {
               </span>
             </button>
             <p className="mt-3 max-w-xs text-sm text-muted">
-              Modern men&apos;s barbershop in Minsk. Style, precision, attitude.
+              Современный мужской барбершоп в Минске. Стиль, точность, характер.
             </p>
           </div>
 
@@ -77,7 +77,7 @@ export default function Footer() {
         </div>
 
         <p className="mt-10 border-t border-border pt-6 text-sm text-white/40">
-          © 2026 Barber Studio. All rights reserved.
+          © 2026 Barber Studio. Все права защищены.
         </p>
       </div>
     </footer>

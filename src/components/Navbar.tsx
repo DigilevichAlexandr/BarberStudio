@@ -3,12 +3,12 @@ import { Menu, X, Scissors } from 'lucide-react'
 import { scrollToId } from '../hooks/useReveal'
 
 const links = [
-  { id: 'home', label: 'Home' },
-  { id: 'services', label: 'Services' },
-  { id: 'gallery', label: 'Gallery' },
-  { id: 'barbers', label: 'Barbers' },
-  { id: 'reviews', label: 'Reviews' },
-  { id: 'contact', label: 'Contacts' },
+  { id: 'home', label: 'Главная' },
+  { id: 'services', label: 'Услуги' },
+  { id: 'gallery', label: 'Галерея' },
+  { id: 'barbers', label: 'Барберы' },
+  { id: 'reviews', label: 'Отзывы' },
+  { id: 'contact', label: 'Контакты' },
 ]
 
 export default function Navbar() {
@@ -47,7 +47,7 @@ export default function Navbar() {
           type="button"
           onClick={() => go('home')}
           className="flex items-center gap-2 text-left"
-          aria-label="Barber Studio home"
+          aria-label="Barber Studio — на главную"
         >
           <Scissors className="h-5 w-5 text-accent" />
           <span className="heading-display text-lg tracking-[0.12em]">
@@ -67,7 +67,7 @@ export default function Navbar() {
             </button>
           ))}
           <button type="button" onClick={() => go('booking')} className="btn-primary">
-            BOOK NOW
+            ЗАПИСАТЬСЯ
           </button>
         </nav>
 
@@ -75,7 +75,7 @@ export default function Navbar() {
           type="button"
           className="rounded-full border border-white/15 p-2 text-white lg:hidden"
           onClick={() => setOpen((v) => !v)}
-          aria-label={open ? 'Close menu' : 'Open menu'}
+          aria-label={open ? 'Закрыть меню' : 'Открыть меню'}
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
@@ -99,7 +99,7 @@ export default function Navbar() {
               onClick={() => go('booking')}
               className="btn-primary mt-2 w-full"
             >
-              BOOK NOW
+              ЗАПИСАТЬСЯ
             </button>
           </nav>
         </div>

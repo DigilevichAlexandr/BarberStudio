@@ -1,15 +1,15 @@
 # Barber Studio
 
-Modern premium barbershop landing page (demo for Minsk).
+Современный премиальный лендинг мужского барбершопа (демо для Минска).
 
-## Stack
+## Стек
 
 - React + TypeScript
 - Vite
 - Tailwind CSS
 - Lucide Icons
 
-## Scripts
+## Скрипты
 
 ```bash
 npm install
@@ -18,12 +18,16 @@ npm run build
 npm run preview
 ```
 
-## Images
+## Изображения
 
-Demo photos come from Unsplash (CDN). For offline / production, replace URLs in:
+Демо-фото с Unsplash (CDN). Для офлайна / продакшена замените URL в:
 
 - `src/data/images.ts`
 - `src/data/hairstyles.ts`
 - `src/data/barbers.ts`
 
-Put local files under `public/images/` (see README there).
+Локальные файлы кладите в `public/images/`.
+
+## Сайт
+
+https://digilevichalexandr.github.io/BarberStudio/

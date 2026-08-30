@@ -10,11 +10,12 @@ export default function About() {
         <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
             <p className="mb-3 text-xs font-semibold tracking-[0.28em] text-accent">
-              ABOUT
+              О НАС
             </p>
             <h2 className="heading-display text-4xl sm:text-5xl lg:text-6xl">
-              MORE THAN
-              <br />A HAIRCUT
+              БОЛЬШЕ, ЧЕМ
+              <br />
+              ПРОСТО СТРИЖКА
             </h2>
             <p className="mt-6 max-w-md text-base leading-relaxed text-muted sm:text-lg">
               Мы создаём не просто стрижки. Мы создаём стиль, который подходит
